@@ -1,3 +1,8 @@
+## ./result-CC.json ("2022-12-01T08:51:05Z")
+| Test Name | Test Result |
+|-----------|-------------|
+| addTest | :heavy_check_mark: |
+| firstTest | :heavy_check_mark: |
 ## ./result-CC.json ("2022-03-31T02:49:40Z")
 | Test Name | Test Result |
 |-----------|-------------|
